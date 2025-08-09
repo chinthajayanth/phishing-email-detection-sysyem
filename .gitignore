@@ -1,0 +1,23 @@
+# Python cache & compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Model files (optional, keep if small enough)
+*.pkl
+*.joblib
+
+# Environment & credentials
+.env
+credentials.json
+token.json
+
+# Logs & reports
+*.log
+*.csv
+phishing_report.pdf
+
+# OS-specific files
+.DS_Store
+Thumbs.db
